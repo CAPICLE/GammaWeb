@@ -1,39 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://CAPICLE.github.io/GammaWeb/about.html</loc>
-    <lastmod>2026-12-01T22:18:41.416Z</lastmod>
-  </url>
-  <url>
-    <loc>https://CAPICLE.github.io/GammaWeb/doc/bounds.html</loc>
-    <lastmod>2026-12-01T22:18:41.417Z</lastmod>
-  </url>
-  <url>
-    <loc>https://CAPICLE.github.io/GammaWeb/doc/Examples/example3.html</loc>
-    <lastmod>2026-12-01T22:18:41.417Z</lastmod>
-  </url>
-  <url>
-    <loc>https://CAPICLE.github.io/GammaWeb/doc/Examples/example5.html</loc>
-    <lastmod>2026-12-01T22:18:41.417Z</lastmod>
-  </url>
-  <url>
-    <loc>https://CAPICLE.github.io/GammaWeb/doc/backgrounds.html</loc>
-    <lastmod>2026-12-01T22:18:41.417Z</lastmod>
-  </url>
-  <url>
-    <loc>https://CAPICLE.github.io/GammaWeb/doc/Examples/example4.html</loc>
-    <lastmod>2026-12-01T22:18:41.417Z</lastmod>
-  </url>
-  <url>
-    <loc>https://CAPICLE.github.io/GammaWeb/doc/Examples/example1.html</loc>
-    <lastmod>2026-12-01T22:18:41.417Z</lastmod>
+    <loc>https://CAPICLE.github.io/GammaWeb/index.html</loc>
+    <lastmod>2026-12-01T23:16:53.014Z</lastmod>
   </url>
   <url>
     <loc>https://CAPICLE.github.io/GammaWeb/doc/Examples/example2.html</loc>
-    <lastmod>2026-12-01T22:18:41.417Z</lastmod>
+    <lastmod>2026-12-01T23:16:53.009Z</lastmod>
   </url>
   <url>
-    <loc>https://CAPICLE.github.io/GammaWeb/index.html</loc>
-    <lastmod>2026-12-01T22:18:41.420Z</lastmod>
+    <loc>https://CAPICLE.github.io/GammaWeb/doc/Examples/example4.html</loc>
+    <lastmod>2026-12-01T23:16:53.009Z</lastmod>
+  </url>
+  <url>
+    <loc>https://CAPICLE.github.io/GammaWeb/doc/Examples/example1.html</loc>
+    <lastmod>2026-12-01T23:16:53.009Z</lastmod>
+  </url>
+  <url>
+    <loc>https://CAPICLE.github.io/GammaWeb/about.html</loc>
+    <lastmod>2026-12-01T23:16:53.007Z</lastmod>
+  </url>
+  <url>
+    <loc>https://CAPICLE.github.io/GammaWeb/doc/backgrounds.html</loc>
+    <lastmod>2026-12-01T23:16:53.009Z</lastmod>
+  </url>
+  <url>
+    <loc>https://CAPICLE.github.io/GammaWeb/doc/Examples/example5.html</loc>
+    <lastmod>2026-12-01T23:16:53.009Z</lastmod>
+  </url>
+  <url>
+    <loc>https://CAPICLE.github.io/GammaWeb/doc/Examples/example3.html</loc>
+    <lastmod>2026-12-01T23:16:53.009Z</lastmod>
+  </url>
+  <url>
+    <loc>https://CAPICLE.github.io/GammaWeb/doc/bounds.html</loc>
+    <lastmod>2026-12-01T23:16:53.009Z</lastmod>
   </url>
 </urlset>
