@@ -7,20 +7,6 @@
     "text": "Welcome to the CAPICLE Gamma LIV Webpage"
   },
   {
-    "objectID": "doc/Examples/example2.html",
-    "href": "doc/Examples/example2.html",
-    "title": "How to use LaTeX syntax",
-    "section": "",
-    "text": "In the scientific community, it is very common to have texts, equations, and full documents already written in LaTeX. This implies that one needs to translate such content to the Quarto Markdown syntax explained in the previous guide. However, this template allows for the use of some simple LaTeX syntax (in combination with native syntax), which is converted on the fly to the correct Quarto Markdown format. Start the page with the same YAML header you would use for any other Quarto page. This document serves as both a guide and a test file for the translation rules. It is written using the supported LaTeX commands to explain exactly how the transformation works."
-  },
-  {
-    "objectID": "doc/Examples/example2.html#this-is-a-subsection",
-    "href": "doc/Examples/example2.html#this-is-a-subsection",
-    "title": "How to use LaTeX syntax",
-    "section": "This is a subsection",
-    "text": "This is a subsection\n\nThis is a sub-subsection\nBecause the script converts this directly into native Markdown, the system automatically generates a reference identifier for it based on the heading’s name (lowercase, using hyphens instead of spaces). This allows you to easily link back to the translated section using standard Markdown linking, such as typing [this section](#sections-and-subsections) to navigate back to this section."
-  },
-  {
     "objectID": "doc/Examples/example4.html",
     "href": "doc/Examples/example4.html",
     "title": "How to make dynamic plots",
@@ -63,6 +49,41 @@
     "text": "Shaded Regions\nTo shade a region in a 2D plot, add shade: to the .dynamic-plot block. Write each rule as lower -&gt; upper. At least one boundary must be a curve listed in curves. The other can also be a curve, a constant expression such as 0, or an edge of the plot. Use bottom -&gt; curve below a curve and curve -&gt; top above it.\nThe plot shades where the curves are defined and the lower boundary is at or below the upper one. To fill a closed parametric curve with no gaps, put its ID on both sides of the arrow. Indent the options under each rule.\n\nxrange limits the shading to [min, max] along the x-axis. Use it for rules with different boundaries.\ncolor sets the fill color.\nopacity sets how opaque the fill is (0 to 1, default 0.2).\nlabel adds a legend entry so readers can toggle the shading. It accepts inline LaTeX math.\n\nIn this example, the sliders change the mean and width of the second curve. Shading shows where it sits above the first.\n~~~ {#gauss-fixed .plot-function}\nx: [-4, 6]\nvars:\n  z = (x - 0.5) / 1.1\ny: exp(-0.5 * z**2)\nlabel: $f_1(x)$\ncolor: #1f77b4\n~~~\n\n~~~ {#gauss-moving .plot-function}\nx: [-4, 6]\nsliders:\n  mu: [-1.5, 3.5]\n    steps: 35\n    label: Mean $\\mu$\n    play: true\n  sigma: [0.6, 1.0, 1.4, 1.8]\n    label: Width $\\sigma$\nvars:\n  z = (x - mu) / sigma\ny: 0.85 * exp(-0.5 * z**2)\nlabel: $f_2(x)$\ncolor: #ff7f0e\n~~~\n\n~~~ {.dynamic-plot}\ncurves: gauss-fixed, gauss-moving\nxlabel: $x$\nylabel: Density\nshade:\n  gauss-fixed -&gt; gauss-moving\n    color: #2ca02c\n    opacity: 0.22\n    label: Excess $f_2(x) \\ge f_1(x)$\n~~~"
   },
   {
+    "objectID": "doc/Examples/example2.html",
+    "href": "doc/Examples/example2.html",
+    "title": "How to use LaTeX syntax",
+    "section": "",
+    "text": "In the scientific community, it is very common to have texts, equations, and full documents already written in LaTeX. This implies that one needs to translate such content to the Quarto Markdown syntax explained in the previous guide. However, this template allows for the use of some simple LaTeX syntax (in combination with native syntax), which is converted on the fly to the correct Quarto Markdown format. Start the page with the same YAML header you would use for any other Quarto page. This document serves as both a guide and a test file for the translation rules. It is written using the supported LaTeX commands to explain exactly how the transformation works."
+  },
+  {
+    "objectID": "doc/Examples/example2.html#this-is-a-subsection",
+    "href": "doc/Examples/example2.html#this-is-a-subsection",
+    "title": "How to use LaTeX syntax",
+    "section": "This is a subsection",
+    "text": "This is a subsection\n\nThis is a sub-subsection\nBecause the script converts this directly into native Markdown, the system automatically generates a reference identifier for it based on the heading’s name (lowercase, using hyphens instead of spaces). This allows you to easily link back to the translated section using standard Markdown linking, such as typing [this section](#sections-and-subsections) to navigate back to this section."
+  },
+  {
+    "objectID": "doc/bounds.html",
+    "href": "doc/bounds.html",
+    "title": "QED LIV Lower Bounds Table",
+    "section": "",
+    "text": "Table references\n\n\n[1] Gotz D, Laurent P, Antier S, Covino S, D’Avanzo\nP, D’Elia V and Melandri A 2014 GRB\n140206A: the most distant polarized Gamma-Ray Burst Mon.\nNot. Roy. Astron. Soc. 444 2776–82\n\n\n[2] Cao Z et al 2024 Stringent Tests of Lorentz Invariance Violation from\nLHAASO Observations of GRB 221009A Phys. Rev. Lett.\n133 071501\n\n\n[3] Chen L, Xiong Z, Li C, Chen S and He H 2021 Strong constraints on Lorentz violation using new\nγ-ray\nobservations around PeV Chin. Phys. C\n45 105105\n\n\n[4] Cao Z et al 2022 Exploring Lorentz Invariance Violation from\nUltrahigh-Energy γ Rays Observed by\nLHAASO Phys. Rev. Lett. 128\n051102\n\n\n[5] Lang R G, Martı́nez-Huerta H and Souza V de 2019\nImproved limits on Lorentz invariance violation from\nastrophysical gamma-ray sources Phys. Rev. D\n99 043015\n\n\n[6] Rubtsov G, Satunin P and Sibiryakov S 2017 Constraints on violation of Lorentz invariance from\natmospheric showers initiated by multi-TeV photons\nJCAP 05 049\n\n\n\n\nGotz:2014vza\n\n\nGotz:2014vza\n\n\nLHAASO:2024lub\n\n\nLHAASO:2024lub\n\n\nChen:2021hen\n\n\nCao:2021tat\n\n\nCao:2021tat\n\n\nLang:2018yog\n\n\nRubtsov:2016bea\n\n\n\n\n\n\n\\(\\)"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "MKReyesH"
+  },
+  {
+    "objectID": "about.html#ai-assistance",
+    "href": "about.html#ai-assistance",
+    "title": "About",
+    "section": "AI assistance",
+    "text": "AI assistance\nGemini for Education, accessed through a university Google Workspace for Education account, and ChatGPT, accessed through ChatGPT for Academic Researchers, assisted with writing and revising the template’s filters."
+  },
+  {
     "objectID": "doc/Examples/example1.html",
     "href": "doc/Examples/example1.html",
     "title": "How to write in Quarto Markdown",
@@ -82,48 +103,6 @@
     "title": "How to write in Quarto Markdown",
     "section": "Footnotes",
     "text": "Footnotes\n\n\nFor example, this is a footnote.↩︎"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "MKReyesH"
-  },
-  {
-    "objectID": "about.html#ai-assistance",
-    "href": "about.html#ai-assistance",
-    "title": "About",
-    "section": "AI assistance",
-    "text": "AI assistance\nGemini for Education, accessed through a university Google Workspace for Education account, and ChatGPT, accessed through ChatGPT for Academic Researchers, assisted with writing and revising the template’s filters."
-  },
-  {
-    "objectID": "doc/Examples/example5.html",
-    "href": "doc/Examples/example5.html",
-    "title": "How to make dynamic diagrams",
-    "section": "",
-    "text": "Mermaid diagrams, as shown in the Quarto Markdown Guide, work well for showing the steps of a procedure or outlining a few related ideas. For diagrams that readers need to zoom into or explore one connection at a time, this template provides the dynamic-diagrams filter. It can also draw a map of the articles in a folder from the links between them."
-  },
-  {
-    "objectID": "doc/Examples/example5.html#diagram-options",
-    "href": "doc/Examples/example5.html#diagram-options",
-    "title": "How to make dynamic diagrams",
-    "section": "Diagram Options",
-    "text": "Diagram Options\nWrite options as key: value lines inside the block.\n\ndirection applies to flow. Use vertical for top to bottom (the default) or horizontal for left to right.\nhighlight controls which arrows light up when you hover over a node. Use incoming for arrows pointing to it, outgoing for arrows leaving it, or all for both (the default).\nsize controls how arrows affect node size. The default is uniform for diagrams you write and incoming for folder maps.\n\nsize: uniform uses the standard dimensions for each shape.\nsize: incoming counts arrows pointing to a node.\nsize: outgoing counts arrows leaving a node.\nsize: total adds the incoming and outgoing counts.\nsize: net subtracts the outgoing count from the incoming count. A node with three incoming and one outgoing arrow gets a score of 2. A node with equal counts gets a score of 0.\n\nRepeated links between the same two nodes in the same direction count once.\nwidth and height set the diagram frame in whole pixels (at least 200). By default, the frame uses the available width and is 400 pixels high. When you set a width, the frame is centered and shrinks to fit on narrower screens.\n\nGive a diagram an ID, as in ~~~ {#procedure .dynamic-diagram}, to link to it from elsewhere on the page."
-  },
-  {
-    "objectID": "doc/Examples/example5.html#node-options",
-    "href": "doc/Examples/example5.html#node-options",
-    "title": "How to make dynamic diagrams",
-    "section": "Node Options",
-    "text": "Node Options\nWhen writing nodes yourself, put attributes in braces after a node name, on either end of an arrow or on a line of its own. Separate multiple attributes with spaces, as in {shape=\"ellipse\" color=\"#7aa6da\"}. For example, Measurements {shape=\"box\"} adds a node with no arrows. The same name refers to the same node throughout the block. When you set an attribute more than once, its last value is used and the other attributes keep their values.\n\nshape accepts box (a rounded rectangle), circle, ellipse, or diamond. Nodes you write use box by default, and folder maps use circle.\ncolor sets the fill. Automatic fills blend the site’s link color or the map’s depth color with the page background. An explicit fill, such as color=\"#7aa6da\", stays the same when the page theme changes. Use a three- or six-digit hex color in quotes.\nborder-color overrides the border shade derived from the fill. Use the same hex format as for color. The text also takes its color from the fill.\nborder-width sets the outline width in pixels (default 1.5). Use border-width=\"0\" to hide the outline.\nurl opens a link when the reader clicks the node. Use a page-relative URL, a fragment such as url=\"#procedure\", or a full web address."
-  },
-  {
-    "objectID": "doc/Examples/example5.html#mapping-a-folder",
-    "href": "doc/Examples/example5.html#mapping-a-folder",
-    "title": "How to make dynamic diagrams",
-    "section": "Mapping a Folder",
-    "text": "Mapping a Folder\nWith layout: network, set source to a folder path relative to the Quarto project. For example, source: doc maps the .qmd articles under doc/. The map draws arrows from the links between articles in that folder. Each node shows the article’s title from its YAML header, or the file name without .qmd when the article has no title. Click a node to open its article.\nNodes are colored by folder depth. Depth 1 contains the articles directly inside the selected folder, and depth 2 contains the articles one subfolder down.\nWhen nodes are sized by their links, each depth gets its own size range. Shallower nodes get the larger sizes. Within a depth, higher link counts make a node larger, with the first few links having the most effect. With size: net, a node with equal incoming and outgoing counts gets the middle of its depth’s area range. More incoming than outgoing links make it larger, and more outgoing than incoming links make it smaller. Use size: uniform to give nodes of the same shape the same size at every depth.\n\nStyling with Selection Rules\nUse selection rules to style groups of nodes. Start with depth N: followed by attributes in braces to set the base styling for all nodes at that depth. To mark an exception or highlight a group of articles, give those articles a style name with diagram in their YAML headers. Here is the full header of this page.\n---\ntitle: 'How to create dynamic diagrams'\ndiagram: mytag\n---\nAdd style NAME: to the map block, using the same name as in the article header and putting the attributes in braces. Both kinds of rule accept shape, color, border-color, and border-width. Names can contain letters, digits, underscores, and hyphens. Start the name with a letter, digit, or underscore.\nThe map applies the depth rule first, then replaces any properties set by the named style. If a map has no rule for the article’s style name, the node keeps its depth styling.\nThe map below sizes nodes by incoming links and uses green circles for the articles directly inside doc/Examples. The mytag style changes this page’s node to amber while keeping its circle shape.\n~~~ {.dynamic-diagram}\nlayout: network\nsource: doc/Examples\nsize: incoming\nhighlight: incoming\ndepth 1: {shape=\"circle\" color=\"#6eea9a\"}\nstyle mytag: {color=\"#ffb73b\" border-width=4}\n~~~\n\n\n\n\n\n\n\\(\\)"
   },
   {
     "objectID": "doc/Examples/example3.html",
@@ -154,10 +133,31 @@
     "text": "Scientific Units, LaTeX Math Numbers, and INSPIRE-HEP Citations\nThree specialized column tags support physical unit scaling, LaTeX scientific notation, and automated bibliography management:\n\nunits(Unit1: factor1, Unit2: factor2, ...): Implies number and adds a unit selector to the column header. The first unit listed is active by default; selecting another unit multiplies every numeric cell in the column by its conversion factor.\nlatexnum: Implies both number and latex. It displays numeric cells as inline math using the same magnitude thresholds as number. For example, 1.057e-4 displays as \\(1.06 \\times 10^{-4}\\). The formatting updates when the user switches units.\ninspire implies string and takes bare INSPIRE-HEP citation keys such as ReyesHung:2023udr. Separate multiple keys with commas or semicolons. If you use commas, quote the entire CSV field. Hover over a resolved key for Quarto’s citation preview. Click it to jump to its entry in the table’s reference list. With show-biblio: hidden, clicking opens the preview. Each table’s references use the document’s citation style. Citations in the main text [1] use the page bibliography.\n\n~~~ {.dynamic-table}\nsrc: data/Examples/example-table.csv\nsearchable: true\nper-page: 4\nshow-biblio: expanded\ncol 0: header=\"Sector\", dropdown\ncol 1: header=\"Particle\", latex\ncol 2: header=$m$, latexnum, units(GeV: 1, MeV: 1e3, TeV: 1e-3)\ncol 3: header=\"Discovery\", inspire, unsortable\n~~~\n\n\nTable references\n\n\n[1] Neddermeyer S H and Anderson C D 1937 Note\non the Nature of Cosmic Ray Particles Phys. Rev.\n51 884–6\n\n\n[2] Perl M L et al 1975\nEvidence for Anomalous Lepton Production in e+ - e-\nAnnihilation Phys. Rev. Lett. 35\n1489–92\n\n\n[3] Abe F et al 1995 Observation of top quark production in p̄p collisions\nPhys. Rev. Lett. 74 2626–31\n\n\n[4] Arnison G et al\n1983 Experimental Observation of Isolated Large Transverse\nEnergy Electrons with Associated Missing Energy at $\\sqrt{s}= 540$ GeV Phys.\nLett. B 122 103–16\n\n\n[5] Arnison G et al\n1983 Experimental Observation of Lepton Pairs of Invariant\nMass Around 95-GeV/c2 at the CERN SPS\nCollider Phys. Lett. B 126\n398–410\n\n\n[6] Aad G et al 2012 Observation of a new particle in the search for the\nStandard Model Higgs boson with the ATLAS detector at the LHC\nPhys. Lett. B 716 1–29\n\n\n[7] Chatrchyan S et al\n2012 Observation of a New Boson at a Mass of 125 GeV with the\nCMS Experiment at the LHC Phys. Lett. B\n716 30–61\n\n\n\n\nNeddermeyer:1937md\n\n\nPerl:1975bf\n\n\nHerb:1977ek\n\n\nCDF:1995wbb\n\n\nUA1:1983crd\n\n\nUA1:1983mne\n\n\nATLAS:2012yve,\nCMS:2012qbp\n\n\n\n\n\n\n\\(\\)"
   },
   {
-    "objectID": "doc/bounds.html",
-    "href": "doc/bounds.html",
-    "title": "QED LIV Lower Bounds Table",
+    "objectID": "doc/Examples/example5.html",
+    "href": "doc/Examples/example5.html",
+    "title": "How to make dynamic diagrams",
     "section": "",
-    "text": "Table references\n\n\n[1] Gotz D, Laurent P, Antier S, Covino S, D’Avanzo\nP, D’Elia V and Melandri A 2014 GRB\n140206A: the most distant polarized Gamma-Ray Burst Mon.\nNot. Roy. Astron. Soc. 444 2776–82\n\n\n[2] Cao Z et al 2024 Stringent Tests of Lorentz Invariance Violation from\nLHAASO Observations of GRB 221009A Phys. Rev. Lett.\n133 071501\n\n\n[3] Chen L, Xiong Z, Li C, Chen S and He H 2021 Strong constraints on Lorentz violation using new\nγ-ray\nobservations around PeV Chin. Phys. C\n45 105105\n\n\n[4] Cao Z et al 2022 Exploring Lorentz Invariance Violation from\nUltrahigh-Energy γ Rays Observed by\nLHAASO Phys. Rev. Lett. 128\n051102\n\n\n[5] Lang R G, Martı́nez-Huerta H and Souza V de 2019\nImproved limits on Lorentz invariance violation from\nastrophysical gamma-ray sources Phys. Rev. D\n99 043015\n\n\n[6] Rubtsov G, Satunin P and Sibiryakov S 2017 Constraints on violation of Lorentz invariance from\natmospheric showers initiated by multi-TeV photons\nJCAP 05 049\n\n\n\n\nGotz:2014vza\n\n\nLHAASO:2024lub\n\n\nLHAASO:2024lub\n\n\nChen:2021hen\n\n\nCao:2021tat\n\n\nCao:2021tat\n\n\nLang:2018yog\n\n\nRubtsov:2016bea\n\n\n\n\n\n\n\\(\\)"
+    "text": "Mermaid diagrams, as shown in the Quarto Markdown Guide, work well for showing the steps of a procedure or outlining a few related ideas. For diagrams that readers need to zoom into or explore one connection at a time, this template provides the dynamic-diagrams filter. It can also draw a map of the articles in a folder from the links between them."
+  },
+  {
+    "objectID": "doc/Examples/example5.html#diagram-options",
+    "href": "doc/Examples/example5.html#diagram-options",
+    "title": "How to make dynamic diagrams",
+    "section": "Diagram Options",
+    "text": "Diagram Options\nWrite options as key: value lines inside the block.\n\ndirection applies to flow. Use vertical for top to bottom (the default) or horizontal for left to right.\nhighlight controls which arrows light up when you hover over a node. Use incoming for arrows pointing to it, outgoing for arrows leaving it, or all for both (the default).\nsize controls how arrows affect node size. The default is uniform for diagrams you write and incoming for folder maps.\n\nsize: uniform uses the standard dimensions for each shape.\nsize: incoming counts arrows pointing to a node.\nsize: outgoing counts arrows leaving a node.\nsize: total adds the incoming and outgoing counts.\nsize: net subtracts the outgoing count from the incoming count. A node with three incoming and one outgoing arrow gets a score of 2. A node with equal counts gets a score of 0.\n\nRepeated links between the same two nodes in the same direction count once.\nwidth and height set the diagram frame in whole pixels (at least 200). By default, the frame uses the available width and is 400 pixels high. When you set a width, the frame is centered and shrinks to fit on narrower screens.\n\nGive a diagram an ID, as in ~~~ {#procedure .dynamic-diagram}, to link to it from elsewhere on the page."
+  },
+  {
+    "objectID": "doc/Examples/example5.html#node-options",
+    "href": "doc/Examples/example5.html#node-options",
+    "title": "How to make dynamic diagrams",
+    "section": "Node Options",
+    "text": "Node Options\nWhen writing nodes yourself, put attributes in braces after a node name, on either end of an arrow or on a line of its own. Separate multiple attributes with spaces, as in {shape=\"ellipse\" color=\"#7aa6da\"}. For example, Measurements {shape=\"box\"} adds a node with no arrows. The same name refers to the same node throughout the block. When you set an attribute more than once, its last value is used and the other attributes keep their values.\n\nshape accepts box (a rounded rectangle), circle, ellipse, or diamond. Nodes you write use box by default, and folder maps use circle.\ncolor sets the fill. Automatic fills blend the site’s link color or the map’s depth color with the page background. An explicit fill, such as color=\"#7aa6da\", stays the same when the page theme changes. Use a three- or six-digit hex color in quotes.\nborder-color overrides the border shade derived from the fill. Use the same hex format as for color. The text also takes its color from the fill.\nborder-width sets the outline width in pixels (default 1.5). Use border-width=\"0\" to hide the outline.\nurl opens a link when the reader clicks the node. Use a page-relative URL, a fragment such as url=\"#procedure\", or a full web address."
+  },
+  {
+    "objectID": "doc/Examples/example5.html#mapping-a-folder",
+    "href": "doc/Examples/example5.html#mapping-a-folder",
+    "title": "How to make dynamic diagrams",
+    "section": "Mapping a Folder",
+    "text": "Mapping a Folder\nWith layout: network, set source to a folder path relative to the Quarto project. For example, source: doc maps the .qmd articles under doc/. The map draws arrows from the links between articles in that folder. Each node shows the article’s title from its YAML header, or the file name without .qmd when the article has no title. Click a node to open its article.\nNodes are colored by folder depth. Depth 1 contains the articles directly inside the selected folder, and depth 2 contains the articles one subfolder down.\nWhen nodes are sized by their links, each depth gets its own size range. Shallower nodes get the larger sizes. Within a depth, higher link counts make a node larger, with the first few links having the most effect. With size: net, a node with equal incoming and outgoing counts gets the middle of its depth’s area range. More incoming than outgoing links make it larger, and more outgoing than incoming links make it smaller. Use size: uniform to give nodes of the same shape the same size at every depth.\n\nStyling with Selection Rules\nUse selection rules to style groups of nodes. Start with depth N: followed by attributes in braces to set the base styling for all nodes at that depth. To mark an exception or highlight a group of articles, give those articles a style name with diagram in their YAML headers. Here is the full header of this page.\n---\ntitle: 'How to create dynamic diagrams'\ndiagram: mytag\n---\nAdd style NAME: to the map block, using the same name as in the article header and putting the attributes in braces. Both kinds of rule accept shape, color, border-color, and border-width. Names can contain letters, digits, underscores, and hyphens. Start the name with a letter, digit, or underscore.\nThe map applies the depth rule first, then replaces any properties set by the named style. If a map has no rule for the article’s style name, the node keeps its depth styling.\nThe map below sizes nodes by incoming links and uses green circles for the articles directly inside doc/Examples. The mytag style changes this page’s node to amber while keeping its circle shape.\n~~~ {.dynamic-diagram}\nlayout: network\nsource: doc/Examples\nsize: incoming\nhighlight: incoming\ndepth 1: {shape=\"circle\" color=\"#6eea9a\"}\nstyle mytag: {color=\"#ffb73b\" border-width=4}\n~~~\n\n\n\n\n\n\n\\(\\)"
   }
 ]
