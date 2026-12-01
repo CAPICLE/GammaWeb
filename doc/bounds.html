@@ -26,7 +26,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="../site_libs/quarto-nav/quarto-nav.js"></script>
@@ -48,9 +67,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-5de16f5e46225c21e2daa90d340bf64f.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-027a8b0473c750ee69c81c8d6cc89163.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-804eac3382babdd47eaab41f90a16b88.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-027a8b0473c750ee69c81c8d6cc89163.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-1f11680a564dac64fb7b0217707af924.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-1fe13ae473f03e8aebcff5e0bb1d7474.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-1f11680a564dac64fb7b0217707af924.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -634,7 +653,72 @@ window.Quarto = {
 </header>
 
 
-<div class="tabulator-container-wrap" data-headers="[&quot;Messengers&quot;,&quot;Luminality&quot;,&quot;Effects&quot;,&quot;delta(0)&quot;,&quot;ELIV(1)&quot;,&quot;ELIV(2)&quot;,&quot;Category&quot;,&quot;Reference&quot;]" data-rows="[{&quot;col_0&quot;:&quot;Gamma rays&quot;,&quot;col_1&quot;:&quot;&quot;,&quot;col_2&quot;:&quot;Birefrigence&quot;,&quot;col_3&quot;:&quot;&quot;,&quot;col_4&quot;:&quot;1e-16&quot;,&quot;col_5&quot;:&quot;&quot;,&quot;col_6&quot;:&quot;Experimental&quot;,&quot;col_7&quot;:&quot;Gotz:2014vza&quot;,&quot;id&quot;:0},{&quot;col_0&quot;:&quot;Gamma rays&quot;,&quot;col_1&quot;:&quot;+&quot;,&quot;col_2&quot;:&quot;Time delays&quot;,&quot;col_3&quot;:&quot;&quot;,&quot;col_4&quot;:&quot;9.02&quot;,&quot;col_5&quot;:&quot;5.74e-8&quot;,&quot;col_6&quot;:&quot;Experimental&quot;,&quot;col_7&quot;:&quot;LHAASO:2024lub&quot;,&quot;id&quot;:1},{&quot;col_0&quot;:&quot;Gamma rays&quot;,&quot;col_1&quot;:&quot;-&quot;,&quot;col_2&quot;:&quot;Time delays&quot;,&quot;col_3&quot;:&quot;&quot;,&quot;col_4&quot;:&quot;8.20&quot;,&quot;col_5&quot;:&quot;5.66e-8&quot;,&quot;col_6&quot;:&quot;Experimental&quot;,&quot;col_7&quot;:&quot;LHAASO:2024lub&quot;,&quot;id&quot;:2},{&quot;col_0&quot;:&quot;Gamma rays&quot;,&quot;col_1&quot;:&quot;+&quot;,&quot;col_2&quot;:&quot;Pair decay&quot;,&quot;col_3&quot;:&quot;&quot;,&quot;col_4&quot;:&quot;1.39e5&quot;,&quot;col_5&quot;:&quot;1.17e-4&quot;,&quot;col_6&quot;:&quot;Simulation&quot;,&quot;col_7&quot;:&quot;Chen:2021hen&quot;,&quot;id&quot;:3},{&quot;col_0&quot;:&quot;Gamma rays&quot;,&quot;col_1&quot;:&quot;+&quot;,&quot;col_2&quot;:&quot;Pair decay&quot;,&quot;col_3&quot;:&quot;&quot;,&quot;col_4&quot;:&quot;1.16e5&quot;,&quot;col_5&quot;:&quot;1.04e-4&quot;,&quot;col_6&quot;:&quot;Simulation&quot;,&quot;col_7&quot;:&quot;Cao:2021tat&quot;,&quot;id&quot;:4},{&quot;col_0&quot;:&quot;Gamma rays&quot;,&quot;col_1&quot;:&quot;+&quot;,&quot;col_2&quot;:&quot;Splitting&quot;,&quot;col_3&quot;:&quot;&quot;,&quot;col_4&quot;:&quot;&quot;,&quot;col_5&quot;:&quot;1.81e-3&quot;,&quot;col_6&quot;:&quot;Simulation&quot;,&quot;col_7&quot;:&quot;Cao:2021tat&quot;,&quot;id&quot;:5},{&quot;col_0&quot;:&quot;Gamma rays&quot;,&quot;col_1&quot;:&quot;-&quot;,&quot;col_2&quot;:&quot;Breit-Wheeler&quot;,&quot;col_3&quot;:&quot;&quot;,&quot;col_4&quot;:&quot;4.70&quot;,&quot;col_5&quot;:&quot;1.17e-7&quot;,&quot;col_6&quot;:&quot;Theoretical&quot;,&quot;col_7&quot;:&quot;Lang:2018yog&quot;,&quot;id&quot;:6},{&quot;col_0&quot;:&quot;Gamma rays&quot;,&quot;col_1&quot;:&quot;-&quot;,&quot;col_2&quot;:&quot;Bethe-Heitler&quot;,&quot;col_3&quot;:&quot;&quot;,&quot;col_4&quot;:&quot;&quot;,&quot;col_5&quot;:&quot;1.72e-8&quot;,&quot;col_6&quot;:&quot;Theoretical&quot;,&quot;col_7&quot;:&quot;Rubtsov:2016bea&quot;,&quot;id&quot;:7}]" data-columns="[{&quot;dropdown&quot;:true,&quot;index&quot;:0,&quot;type&quot;:&quot;string&quot;},{&quot;dropdown&quot;:true,&quot;index&quot;:1,&quot;type&quot;:&quot;string&quot;},{&quot;dropdown&quot;:true,&quot;index&quot;:2,&quot;type&quot;:&quot;string&quot;},{&quot;header&quot;:&quot;$\\delta^{(0)}$&quot;,&quot;index&quot;:3,&quot;latex&quot;:true,&quot;latexnum&quot;:true,&quot;type&quot;:&quot;number&quot;},{&quot;header&quot;:&quot;$E_\\text{LIV}^{(1)}$&quot;,&quot;index&quot;:4,&quot;latex&quot;:true,&quot;latexnum&quot;:true,&quot;map&quot;:{&quot;GeV&quot;:12200000000000000000,&quot;Planck&quot;:1,&quot;eV&quot;:12200000000000000000000000000},&quot;type&quot;:&quot;number&quot;,&quot;units&quot;:[&quot;Planck&quot;,&quot;eV&quot;,&quot;GeV&quot;]},{&quot;header&quot;:&quot;$E_\\text{LIV}^{(2)}$&quot;,&quot;index&quot;:5,&quot;latex&quot;:true,&quot;latexnum&quot;:true,&quot;map&quot;:{&quot;GeV&quot;:12200000000000000000,&quot;Planck&quot;:1,&quot;eV&quot;:12200000000000000000000000000},&quot;type&quot;:&quot;number&quot;,&quot;units&quot;:[&quot;Planck&quot;,&quot;eV&quot;,&quot;GeV&quot;]},{&quot;index&quot;:6,&quot;inspire&quot;:true,&quot;type&quot;:&quot;string&quot;},{&quot;index&quot;:7,&quot;type&quot;:&quot;string&quot;}]" data-searchable="true" data-perpage="15" data-sortable="true"></div>
+<div class="tabulator-container-wrap" data-headers="[&quot;Messengers&quot;,&quot;Luminality&quot;,&quot;Effects&quot;,&quot;delta(0)&quot;,&quot;ELIV(1)&quot;,&quot;ELIV(2)&quot;,&quot;Category&quot;,&quot;Reference&quot;]" data-rows="[{&quot;col_0&quot;:&quot;Gamma rays&quot;,&quot;col_1&quot;:&quot;&quot;,&quot;col_2&quot;:&quot;Birefrigence&quot;,&quot;col_3&quot;:&quot;&quot;,&quot;col_4&quot;:&quot;1e-16&quot;,&quot;col_5&quot;:&quot;&quot;,&quot;col_6&quot;:&quot;Experimental&quot;,&quot;col_7&quot;:&quot;Gotz:2014vza&quot;,&quot;id&quot;:0},{&quot;col_0&quot;:&quot;Gamma rays&quot;,&quot;col_1&quot;:&quot;+&quot;,&quot;col_2&quot;:&quot;Time delays&quot;,&quot;col_3&quot;:&quot;&quot;,&quot;col_4&quot;:&quot;9.02&quot;,&quot;col_5&quot;:&quot;5.74e-8&quot;,&quot;col_6&quot;:&quot;Experimental&quot;,&quot;col_7&quot;:&quot;LHAASO:2024lub&quot;,&quot;id&quot;:1},{&quot;col_0&quot;:&quot;Gamma rays&quot;,&quot;col_1&quot;:&quot;-&quot;,&quot;col_2&quot;:&quot;Time delays&quot;,&quot;col_3&quot;:&quot;&quot;,&quot;col_4&quot;:&quot;8.20&quot;,&quot;col_5&quot;:&quot;5.66e-8&quot;,&quot;col_6&quot;:&quot;Experimental&quot;,&quot;col_7&quot;:&quot;LHAASO:2024lub&quot;,&quot;id&quot;:2},{&quot;col_0&quot;:&quot;Gamma rays&quot;,&quot;col_1&quot;:&quot;+&quot;,&quot;col_2&quot;:&quot;Pair decay&quot;,&quot;col_3&quot;:&quot;&quot;,&quot;col_4&quot;:&quot;1.39e5&quot;,&quot;col_5&quot;:&quot;1.17e-4&quot;,&quot;col_6&quot;:&quot;Simulation&quot;,&quot;col_7&quot;:&quot;Chen:2021hen&quot;,&quot;id&quot;:3},{&quot;col_0&quot;:&quot;Gamma rays&quot;,&quot;col_1&quot;:&quot;+&quot;,&quot;col_2&quot;:&quot;Pair decay&quot;,&quot;col_3&quot;:&quot;&quot;,&quot;col_4&quot;:&quot;1.16e5&quot;,&quot;col_5&quot;:&quot;1.04e-4&quot;,&quot;col_6&quot;:&quot;Simulation&quot;,&quot;col_7&quot;:&quot;Cao:2021tat&quot;,&quot;id&quot;:4},{&quot;col_0&quot;:&quot;Gamma rays&quot;,&quot;col_1&quot;:&quot;+&quot;,&quot;col_2&quot;:&quot;Splitting&quot;,&quot;col_3&quot;:&quot;&quot;,&quot;col_4&quot;:&quot;&quot;,&quot;col_5&quot;:&quot;1.81e-3&quot;,&quot;col_6&quot;:&quot;Simulation&quot;,&quot;col_7&quot;:&quot;Cao:2021tat&quot;,&quot;id&quot;:5},{&quot;col_0&quot;:&quot;Gamma rays&quot;,&quot;col_1&quot;:&quot;-&quot;,&quot;col_2&quot;:&quot;Breit-Wheeler&quot;,&quot;col_3&quot;:&quot;&quot;,&quot;col_4&quot;:&quot;4.70&quot;,&quot;col_5&quot;:&quot;1.17e-7&quot;,&quot;col_6&quot;:&quot;Theoretical&quot;,&quot;col_7&quot;:&quot;Lang:2018yog&quot;,&quot;id&quot;:6},{&quot;col_0&quot;:&quot;Gamma rays&quot;,&quot;col_1&quot;:&quot;-&quot;,&quot;col_2&quot;:&quot;Bethe-Heitler&quot;,&quot;col_3&quot;:&quot;&quot;,&quot;col_4&quot;:&quot;&quot;,&quot;col_5&quot;:&quot;1.72e-8&quot;,&quot;col_6&quot;:&quot;Theoretical&quot;,&quot;col_7&quot;:&quot;Rubtsov:2016bea&quot;,&quot;id&quot;:7}]" data-columns="[{&quot;dropdown&quot;:true,&quot;index&quot;:0,&quot;type&quot;:&quot;string&quot;},{&quot;dropdown&quot;:true,&quot;index&quot;:1,&quot;type&quot;:&quot;string&quot;},{&quot;dropdown&quot;:true,&quot;index&quot;:2,&quot;type&quot;:&quot;string&quot;},{&quot;header&quot;:&quot;$\\delta^{(0)}$&quot;,&quot;index&quot;:3,&quot;latex&quot;:true,&quot;latexnum&quot;:true,&quot;type&quot;:&quot;number&quot;},{&quot;header&quot;:&quot;$E_\\text{LIV}^{(1)}$&quot;,&quot;index&quot;:4,&quot;latex&quot;:true,&quot;latexnum&quot;:true,&quot;map&quot;:{&quot;GeV&quot;:12200000000000000000,&quot;Planck&quot;:1,&quot;eV&quot;:12200000000000000000000000000},&quot;type&quot;:&quot;number&quot;,&quot;units&quot;:[&quot;Planck&quot;,&quot;eV&quot;,&quot;GeV&quot;]},{&quot;header&quot;:&quot;$E_\\text{LIV}^{(2)}$&quot;,&quot;index&quot;:5,&quot;latex&quot;:true,&quot;latexnum&quot;:true,&quot;map&quot;:{&quot;GeV&quot;:12200000000000000000,&quot;Planck&quot;:1,&quot;eV&quot;:12200000000000000000000000000},&quot;type&quot;:&quot;number&quot;,&quot;units&quot;:[&quot;Planck&quot;,&quot;eV&quot;,&quot;GeV&quot;]},{&quot;dropdown&quot;:true,&quot;index&quot;:6,&quot;type&quot;:&quot;string&quot;},{&quot;index&quot;:7,&quot;inspire&quot;:true,&quot;type&quot;:&quot;string&quot;}]" data-searchable="true" data-perpage="15" data-sortable="true"></div>
+<details class="dynamic-table-refs quarto-appendix-contents" hidden="">
+<summary class="fw-semibold py-2">Table references</summary>
+<div class="references csl-bib-body" role="list">
+<div id="ref-dynamic-table-1-Gotz:2014vza" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[1] </div><div class="csl-right-inline">Gotz D, Laurent P, Antier S, Covino S, D’Avanzo
+P, D’Elia V and Melandri A 2014 <a href="https://doi.org/10.1093/mnras/stu1634"><span class="nocase">GRB
+140206A: the most distant polarized Gamma-Ray Burst</span></a> <em>Mon.
+Not. Roy. Astron. Soc.</em> <strong>444</strong> 2776–82</div>
+</div>
+<div id="ref-dynamic-table-1-LHAASO:2024lub" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[2] </div><div class="csl-right-inline"><span class="nocase">Cao Z et al</span> 2024 <a href="https://doi.org/10.1103/PhysRevLett.133.071501"><span class="nocase">Stringent Tests of Lorentz Invariance Violation from
+LHAASO Observations of GRB 221009A</span></a> <em>Phys. Rev. Lett.</em>
+<strong>133</strong> 071501</div>
+</div>
+<div id="ref-dynamic-table-1-Chen:2021hen" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[3] </div><div class="csl-right-inline">Chen L, Xiong Z, Li C, Chen S and He H 2021 <a href="https://doi.org/10.1088/1674-1137/ac1166"><span class="nocase">Strong constraints on Lorentz violation using new
+<span><span class="math inline"><em>γ</em></span></span>-ray
+observations around PeV</span></a> <em>Chin. Phys. C</em>
+<strong>45</strong> 105105</div>
+</div>
+<div id="ref-dynamic-table-1-Cao:2021tat" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[4] </div><div class="csl-right-inline"><span class="nocase">Cao Z et al</span> 2022 <a href="https://doi.org/10.1103/PhysRevLett.128.051102"><span class="nocase">Exploring Lorentz Invariance Violation from
+Ultrahigh-Energy <span><span class="math inline"><em>γ</em></span></span> Rays Observed by
+LHAASO</span></a> <em>Phys. Rev. Lett.</em> <strong>128</strong>
+051102</div>
+</div>
+<div id="ref-dynamic-table-1-Lang:2018yog" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[5] </div><div class="csl-right-inline">Lang R G, Martı́nez-Huerta H and Souza V de 2019
+<a href="https://doi.org/10.1103/PhysRevD.99.043015"><span class="nocase">Improved limits on Lorentz invariance violation from
+astrophysical gamma-ray sources</span></a> <em>Phys. Rev. D</em>
+<strong>99</strong> 043015</div>
+</div>
+<div id="ref-dynamic-table-1-Rubtsov:2016bea" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[6] </div><div class="csl-right-inline">Rubtsov G, Satunin P and Sibiryakov S 2017 <a href="https://doi.org/10.1088/1475-7516/2017/05/049"><span class="nocase">Constraints on violation of Lorentz invariance from
+atmospheric showers initiated by multi-TeV photons</span></a>
+<em>JCAP</em> <strong>05</strong> 049</div>
+</div>
+</div>
+<div class="dynamic-table-citations" hidden="">
+<div data-citation-cell="0-col_7">
+<span class="citation" data-cites="dynamic-table-1-Gotz:2014vza"><a href="#ref-dynamic-table-1-Gotz:2014vza" role="doc-biblioref" data-tippy-popperoptions="{&quot;strategy&quot;:&quot;fixed&quot;}">Gotz:2014vza</a></span>
+</div>
+<div data-citation-cell="1-col_7">
+<span class="citation" data-cites="dynamic-table-1-LHAASO:2024lub"><a href="#ref-dynamic-table-1-LHAASO:2024lub" role="doc-biblioref" data-tippy-popperoptions="{&quot;strategy&quot;:&quot;fixed&quot;}">LHAASO:2024lub</a></span>
+</div>
+<div data-citation-cell="2-col_7">
+<span class="citation" data-cites="dynamic-table-1-LHAASO:2024lub"><a href="#ref-dynamic-table-1-LHAASO:2024lub" role="doc-biblioref" data-tippy-popperoptions="{&quot;strategy&quot;:&quot;fixed&quot;}">LHAASO:2024lub</a></span>
+</div>
+<div data-citation-cell="3-col_7">
+<span class="citation" data-cites="dynamic-table-1-Chen:2021hen"><a href="#ref-dynamic-table-1-Chen:2021hen" role="doc-biblioref" data-tippy-popperoptions="{&quot;strategy&quot;:&quot;fixed&quot;}">Chen:2021hen</a></span>
+</div>
+<div data-citation-cell="4-col_7">
+<span class="citation" data-cites="dynamic-table-1-Cao:2021tat"><a href="#ref-dynamic-table-1-Cao:2021tat" role="doc-biblioref" data-tippy-popperoptions="{&quot;strategy&quot;:&quot;fixed&quot;}">Cao:2021tat</a></span>
+</div>
+<div data-citation-cell="5-col_7">
+<span class="citation" data-cites="dynamic-table-1-Cao:2021tat"><a href="#ref-dynamic-table-1-Cao:2021tat" role="doc-biblioref" data-tippy-popperoptions="{&quot;strategy&quot;:&quot;fixed&quot;}">Cao:2021tat</a></span>
+</div>
+<div data-citation-cell="6-col_7">
+<span class="citation" data-cites="dynamic-table-1-Lang:2018yog"><a href="#ref-dynamic-table-1-Lang:2018yog" role="doc-biblioref" data-tippy-popperoptions="{&quot;strategy&quot;:&quot;fixed&quot;}">Lang:2018yog</a></span>
+</div>
+<div data-citation-cell="7-col_7">
+<span class="citation" data-cites="dynamic-table-1-Rubtsov:2016bea"><a href="#ref-dynamic-table-1-Rubtsov:2016bea" role="doc-biblioref" data-tippy-popperoptions="{&quot;strategy&quot;:&quot;fixed&quot;}">Rubtsov:2016bea</a></span>
+</div>
+</div>
+</details>
 
 
 
