@@ -67,9 +67,9 @@ div.csl-indent {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-5de16f5e46225c21e2daa90d340bf64f.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-433d71728e456d9d14c42858efa779a9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-68d7e2ba9812fdf710ca672d3a948bfe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-433d71728e456d9d14c42858efa779a9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-027a8b0473c750ee69c81c8d6cc89163.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-804eac3382babdd47eaab41f90a16b88.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-027a8b0473c750ee69c81c8d6cc89163.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -224,7 +224,7 @@ div.csl-indent {
   overflow: visible !important;
 }
 .tabulator .tabulator-header .tabulator-col .tabulator-col-content .tabulator-col-title {
-  white-space: normal;
+  white-space: pre-wrap;
   overflow-wrap: break-word;
 }
 .tabulator .tabulator-header .tabulator-col.tabulator-sortable:hover {
@@ -279,8 +279,11 @@ div.csl-indent {
 }
 .tabulator-row .tabulator-cell {
   border-right-color: var(--bs-border-color) !important;
-  white-space: normal;
+  white-space: pre-wrap;
   overflow-wrap: break-word;
+}
+.tabulator-cell > [data-citation-cell] {
+  white-space: normal;
 }
 
 .tabulator-footer {
@@ -1504,8 +1507,17 @@ window.MathRenderer = window.MathRenderer || {
   // Header controls composed with the column's display formatter.
   const ColumnFeatures = {
     dropdown: (colDef, colCfg, ctx) => {
-      const rawValues = [...new Set(ctx.rows.map(r => r[colCfg.field]).filter(v => v !== null && v !== undefined && v !== ""))].sort();
-      const options = [{ label: "All", value: "" }, ...rawValues.map(v => ({ label: v, value: v }))];
+      const rawValues = [...new Set(ctx.rows.map(row => row[colCfg.field]).filter(Boolean))];
+      const options = [{ label: "All", value: "" }];
+      if (Array.isArray(colCfg.dropdown)) {
+        const accepted = colCfg.dropdown.map(choice => new Set(choice.values));
+        const valuesByCell = new Map(rawValues.map(value => [value, value.split(",").map(item => item.trim())]));
+        options.push(...colCfg.dropdown.map(({ label }, index) => ({ label, value: String(index) })));
+        colDef.headerFilterFunc = (selected, value) =>
+          selected === "" || (valuesByCell.get(value)?.some(item => accepted[selected].has(item)) ?? false);
+      } else {
+        options.push(...rawValues.sort().map(value => ({ label: value, value })));
+      }
       colDef.headerFilter = (cell, onRendered, success) => createSelectMenu(options, success);
     },
 
