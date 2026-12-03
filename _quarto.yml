@@ -5,10 +5,16 @@ website:
   title: "CAPICLE Gamma LIV"
   search: true
   navbar:
+    background: primary
     logo:
       light: img/logo/logo_white.png
       dark: img/logo/logo_white.png
     left:
+      - text: "Bounds"
+        href: doc/bounds.qmd
+      - text: "Backgrounds"
+        href: doc/backgrounds.qmd
+    right:
       - text: "Examples"
         menu:
           - href: doc/Examples/example1.qmd
@@ -16,11 +22,6 @@ website:
           - href: doc/Examples/example3.qmd
           - href: doc/Examples/example4.qmd
           - href: doc/Examples/example5.qmd
-      - text: "Bounds"
-        href: doc/bounds.qmd
-      - text: "Backgrounds"
-        href: doc/backgrounds.qmd
-    right:
       - text: "About"
         href: about.qmd
       - icon: github
