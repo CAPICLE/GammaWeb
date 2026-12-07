@@ -156,8 +156,8 @@
   {
     "objectID": "doc/bounds.html",
     "href": "doc/bounds.html",
-    "title": "QED LIV Lower Bounds Table",
+    "title": "QED LIV Bounds Table",
     "section": "",
-    "text": "\\[\nE^2 = m^2 + \\delta_\\text{LIV}^{(0)} + p^2 \\left(1+\\left(\\frac{p}{E_\\text{LIV}^{(1)}}\\right)+\\left(\\frac{p}{E_\\text{LIV}^{(2)}}\\right)^2\\right)\n\\tag{1}\\]\n\n\nTable references\n\n\n[1] Maccione L, Liberati S, Celotti A and Kirk J G\n2007 New constraints on Planck-scale Lorentz Violation in QED\nfrom the Crab Nebula JCAP 10\n013\n\n\n[2] Liberati S, Maccione L and Sotiriou T P 2012 Scale hierarchy in Horava-Lifshitz gravity: a strong\nconstraint from synchrotron radiation in the Crab nebula\nPhys. Rev. Lett. 109 151602\n\n\n[3] Rubtsov G, Satunin P and Sibiryakov S 2017 Constraints on violation of Lorentz invariance from\natmospheric showers initiated by multi-TeV photons\nJCAP 05 049\n\n\n\n\nMaccione:2007yc\n\n\nLiberati:2012jf\n\n\nRubtsov:2016bea\n\n\n\n\n\n\n\\(\\)"
+    "text": "\\[\nE_\\gamma^2 = p_\\gamma^2 \\left(1 + \\sum_{n=0}^{2} \\eta_\\gamma^{(n)} \\left(\\frac{p_\\gamma}{M_{Pl}}\\right)^{n} \\right)\n\\tag{1}\\]\n\\[\nE_{\\pm}^2 = m_e^2 + p_{\\pm}^2 \\left(1 + \\sum_{n=0}^{2} \\eta_e^{(n)} (\\pm 1)^n \\left(\\frac{p_{\\pm}}{M_{Pl}}\\right)^n \\right)\n\\tag{2}\\]\n\n\nTable references\n\n\n[1] Maccione L, Liberati S, Celotti A and Kirk J G\n2007 New constraints on Planck-scale Lorentz Violation in QED\nfrom the Crab Nebula JCAP 10\n013\n\n\n[2] Liberati S, Maccione L and Sotiriou T P 2012 Scale hierarchy in Horava-Lifshitz gravity: a strong\nconstraint from synchrotron radiation in the Crab nebula\nPhys. Rev. Lett. 109 151602\n\n\n[3] Rubtsov G, Satunin P and Sibiryakov S 2017 Constraints on violation of Lorentz invariance from\natmospheric showers initiated by multi-TeV photons\nJCAP 05 049\n\n\n[4] Jacobson T, Liberati S and Mattingly D 2006 Lorentz violation at high energy: Concepts, phenomena and\nastrophysical constraints Annals Phys.\n321 150–96\n\n\n\n\nMaccione:2007yc\n\n\nLiberati:2012jf\n\n\nRubtsov:2016bea\n\n\nJacobson:2005bg\n\n\n\n\n\n\n\\(\\)"
   }
 ]
