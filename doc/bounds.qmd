@@ -1,10 +1,14 @@
 ---
-title: 'QED LIV Lower Bounds Table'
+title: 'QED LIV Bounds Table'
 ---
 
 $$
-E^2 = m^2 + \delta_\text{LIV}^{(0)} + p^2 \left(1+\left(\frac{p}{E_\text{LIV}^{(1)}}\right)+\left(\frac{p}{E_\text{LIV}^{(2)}}\right)^2\right)
-$$ {#eq-MDR}
+E_\gamma^2 = p_\gamma^2 \left(1 + \sum_{n=0}^{2} \eta_\gamma^{(n)} \left(\frac{p_\gamma}{M_{Pl}}\right)^{n} \right)
+$$ {#eq-gamma-MDR}
+
+$$
+E_{\pm}^2 = m_e^2 + p_{\pm}^2 \left(1 + \sum_{n=0}^{2} \eta_e^{(n)} (\pm 1)^n \left(\frac{p_{\pm}}{M_{Pl}}\right)^n \right)
+$$ {#eq-fermion-MDR}
 
 ~~~ {.dynamic-table}
 src: data/bounds.csv
@@ -15,9 +19,9 @@ show-biblio: hidden
 col 0: string, dropdown
 col 1: string, dropdown
 col 2: string, dropdown(-:-|±,+:+|±)
-col 3: header=$\delta_\text{LIV}^{(0)}$, latexnum
-col 4: header=$E_\text{LIV}^{(1)}$, latexnum, units(Planck: 1, eV: 1.22e28, GeV: 1.22e19)
-col 5: header=$E_\text{LIV}^{(2)}$, latexnum, units(Planck: 1, eV: 1.22e28, GeV: 1.22e19)
+col 3: header=$\delta_\text{LIV}^{(0)}<$, latexnum
+col 4: header=$E_\text{LIV}^{(1)}>$, latexnum, units(Planck: 1, eV: 1.22e28, GeV: 1.22e19)
+col 5: header=$E_\text{LIV}^{(2)}>$, latexnum, units(Planck: 1, eV: 1.22e28, GeV: 1.22e19)
 col 6: number
 col 7: simbad
 col 8: number
