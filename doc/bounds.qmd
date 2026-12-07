@@ -1,6 +1,8 @@
 ---
-title: 'QED LIV Bounds Table'
+title: 'QED LIV Bounds Catalog'
 ---
+
+# QED LIV upper bounds table
 
 ~~~ {.dynamic-table}
 src: data/bounds.csv
@@ -11,30 +13,12 @@ show-biblio: hidden
 col 0: string, dropdown
 col 1: string, dropdown
 col 2: string, dropdown(-:-|±,+:+|±)
-col 3: header=$\delta_\text{LIV}^{(0)}<$, latexnum
-col 4: header=$E_\text{LIV}^{(1)}>$, latexnum, units(Planck: 1, eV: 1.22e28, GeV: 1.22e19)
-col 5: header=$E_\text{LIV}^{(2)}>$, latexnum, units(Planck: 1, eV: 1.22e28, GeV: 1.22e19)
+col 3: header=$\delta_\text{LIV}^{(0)}$, latexnum
+col 4: header=$E_\text{LIV}^{(1)}$, latexnum, units(Planck: 1, eV: 1.22e28, GeV: 1.22e19)
+col 5: header=$E_\text{LIV}^{(2)}$, latexnum, units(Planck: 1, eV: 1.22e28, GeV: 1.22e19)
 col 6: number
 col 7: simbad
 col 8: number
 col 9: inspire
 col 10: string
 ~~~
-
-# The model
-
-We consider a **local**, **gauge-invariant**, and **isotropic** Lorentz-violating extension of the Quantum Electrodynamics (QED) Lagrangian.
-
-Without any additional assumptions, this framework permits parity-odd operators that produce polarization- and helicity-dependent effects. These effects are already stringently constrained by the absence of Vacuum Birefringence for photons and helicity-dependent Vacuum Cherenkov emission for electrons. To exclude these tightly constrained effects and simplify the parameter space, we additionally assume **parity invariance**.
-
-In this model, the photon dispersion relation takes the form
-
-$$
-E_\gamma^2 = p_\gamma^2 \left(1 + \sum_{n=0}^{2} \eta_\gamma^{(n)} \left(\frac{p_\gamma}{E_{Pl}}\right)^{n} \right)
-$$ {#eq-gamma-MDR}
-
-Similarly, the electron ($-$) and positron ($+$) dispersion relations are given by
-
-$$
-E_{\pm}^2 = m_e^2 + p_{\pm}^2 \left(1 - \sum_{n=0}^{2} (\pm 1)^{n} \eta_e^{(n)} \left(\frac{p_{\pm}}{E_{Pl}}\right)^{n} \right)
-$$ {#eq-fermion-MDR}
