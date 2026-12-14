@@ -19,7 +19,7 @@ col 4: number, header=$E_\text{LIV}^{(1)}$, units(Planck: 1, eV: 1.22e28, GeV: 1
 col 5: number, header=$E_\text{LIV}^{(2)}$, units(Planck: 1, eV: 1.22e28, GeV: 1.22e19), display(dec:"${value,2}$", sci:"${value.sci.m,2} \times 10^{{value.sci.e}}$")
 col 6: number
 col 7: string, value="[{input}]{.simbad}"
-col 8: number
+col 8: number, display="{value,0}"
 col 9: string, value="[@{input}]"
 col 10: string
 ~~~
