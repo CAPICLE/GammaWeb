@@ -14,9 +14,9 @@ dec-range: [0.01,100]
 col 0: string, filter
 col 1: string, filter
 col 2: string, value(sep: ";"), filter(-: - | ±, +: + | ±)
-col 3: number, header=$\delta_\text{LIV}^{(0)}$
-col 4: number, header=$E_\text{LIV}^{(1)}$, units(Planck: 1, eV: 1.22e28, GeV: 1.22e19)
-col 5: number, header=$E_\text{LIV}^{(2)}$, units(Planck: 1, eV: 1.22e28, GeV: 1.22e19)
+col 3: number, header=$\delta_\text{LIV}^{(0)}$, display(dec:${value,2}$, sci:${value.sci.m,2} \times 10^{{value.sci.e}}$)
+col 4: number, header=$E_\text{LIV}^{(1)}$, units(Planck: 1, eV: 1.22e28, GeV: 1.22e19), display(dec:${value,2}$, sci:${value.sci.m,2} \times 10^{{value.sci.e}}$)
+col 5: number, header=$E_\text{LIV}^{(2)}$, units(Planck: 1, eV: 1.22e28, GeV: 1.22e19), display(dec:${value,2}$, sci:${value.sci.m,2} \times 10^{{value.sci.e}}$)
 col 6: number
 col 7: string, value="[{input}]{.simbad}"
 col 8: number
