@@ -6,22 +6,13 @@ website:
   search: true
   navbar:
     background: primary
-    logo:
-      light: img/logo/logo_white.png
-      dark: img/logo/logo_white.png
+    #logo:
+    #  light: img/logo/logo_white.png
+    #  dark: img/logo/logo_white.png
     left:
       - text: "Bounds"
         href: doc/bounds.qmd
-      - text: "Backgrounds"
-        href: doc/backgrounds.qmd
     right:
-      - text: "Examples"
-        menu:
-          - href: doc/Examples/example1.qmd
-          - href: doc/Examples/example2.qmd
-          - href: doc/Examples/example3.qmd
-          - href: doc/Examples/example4.qmd
-          - href: doc/Examples/example5.qmd
       - text: "About"
         href: about.qmd
       - icon: github
@@ -40,10 +31,21 @@ format:
 
 bibliography: bib/references.bib
 csl: bib/jcap.csl
+inspire-fetching: true
+simbad-fetching: true
 
-filters: # To remove the feature comment its line
-  - include/theme-toggle/theme-toggle.lua
-  - include/latex-to-quarto/latex-to-quarto.lua
-  - include/dynamic-tables/dynamic-tables.lua
-  - include/dynamic-plots/dynamic-plots.lua
-  - include/dynamic-diagrams/dynamic-diagrams.lua
+filters:
+  - at: pre-ast
+    path: include/latex-to-quarto/latex-to-quarto.lua
+  - at: pre-quarto
+    path: include/theme-toggle/theme-toggle.lua
+  - at: pre-quarto
+    path: include/dynamic-tables/dynamic-tables.lua
+  - at: pre-quarto
+    path: include/dynamic-plots/dynamic-plots.lua
+  - at: pre-quarto
+    path: include/dynamic-diagrams/dynamic-diagrams.lua
+  - at: post-quarto
+    path: include/inspire-fetching/inspire-fetching.lua
+  - at: post-quarto
+    path: include/simbad-fetching/simbad-fetching.lua
