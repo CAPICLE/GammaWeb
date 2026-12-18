@@ -2,6 +2,16 @@
 title: 'QED-LIV Bounds Catalog'
 ---
 
+# Modified dispersion relations and parameter conventions
+
+Let us consider a local, gauge-invariant, and spatially isotropic Lorentz-violating extension of Quantum Electrodynamics (QED). For a given particle labeled by a index $\alpha$, encoding particle species (photon, electron), particle/antiparticle sector, and polarization/spin state, we can write a Modified Dispersion Relation (MDR) as
+
+$$
+E_{\alpha}^2 = |p|^2 + m_{\alpha}^2 + |p|^2 \sum_{n=0}^{\infty} s_{\alpha}^{(n)} \eta_{\alpha}^{(n)} \left(\frac{p}{E_{\text{Pl}}}\right)^n .
+$$ {#eq-mdr-general}
+
+One usually only considers the dominant order correction.
+
 # QED-LIV 1-parameter models bounds table
 
 ~~~ {.dynamic-table}
