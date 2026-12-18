@@ -2,14 +2,6 @@
 title: 'QED-LIV Bounds Catalog'
 ---
 
-# Model
-
-Let us consider a local, gauge-invariant, and spatially isotropic Lorentz-violating extension of Quantum Electrodynamics (QED). For a given mode labeled by a index $\alpha$, encoding particle species (photon, electron), particle/antiparticle sector, and polarization/spin state, we can write a Modified Dispersion Relation (MDR) as
-
-$$
-E_{\alpha}^2 = |p|^2 + m_{\alpha}^2 + |p|^2 \sum_{n=0}^{\infty} s_{\alpha}^{(n)} \eta_{\alpha}^{(n)} \left(\frac{p}{E_{\text{Pl}}}\right)^n ,
-$$ {#eq-mdr-general}
-
 # QED-LIV 1-parameter models bounds table
 
 ~~~ {.dynamic-table}
@@ -21,7 +13,7 @@ per-page: 15
 dec-range: [0.01,100]
 col 0: string, filter
 col 1: string, filter
-col 2: string, value(sep: ";"), filter(-: - | ±, +: + | ±)
+col 2: string, header=$s^{(n)}$, value(sep: ";"), filter(-: - | ±, +: + | ±)
 col 3: number, header=$\delta_\text{LIV}^{(0)}$, display(dec:"${value,2}$", sci:"${value.sci.m,2} \times 10^{{value.sci.e}}$")
 col 4: number, header=$E_\text{LIV}^{(1)}$, units(Planck: 1, eV: 1.22e28, GeV: 1.22e19), display(dec:"${value,2}$", sci:"${value.sci.m,2} \times 10^{{value.sci.e}}$")
 col 5: number, header=$E_\text{LIV}^{(2)}$, units(Planck: 1, eV: 1.22e28, GeV: 1.22e19), display(dec:"${value,2}$", sci:"${value.sci.m,2} \times 10^{{value.sci.e}}$")

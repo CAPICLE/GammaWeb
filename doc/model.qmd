@@ -1,0 +1,96 @@
+---
+title: 'Theoretical model'
+---
+
+\section{SME Framework and Effective Lagrangian}
+
+In four-dimensional Minkowski spacetime with metric signature $(+,-,-,-)$ and natural units ($\hbar = c = 1$), the standard QED Lagrangian is
+
+\begin{equation}
+\mathcal{L}_{\mathrm{QED}} = -\frac{1}{4} F_{\mu\nu} F^{\mu\nu} + \bar{\psi}\left(i\gamma^\mu D_\mu - m_e\right)\psi ,
+\end{equation}
+
+where $F_{\mu\nu} = \partial_\mu A_\nu - \partial_\nu A_\mu$, $D_\mu = \partial_\mu + i q A_\mu$, and $m_e$ is the electron mass.
+
+Treating Lorentz invariance violation (LIV) perturbatively to first order within a local, $U(1)$ gauge-invariant Standard-Model Extension (SME) well below the new-physics scale, we organize LIV corrections by canonical operator mass dimension $d = 4 + n$ ($n \ge 0$):
+
+\begin{equation}
+\mathcal{L}_{\mathrm{SME}} = \mathcal{L}_{\mathrm{QED}} + \sum_{n=0}^{\infty} \left( \mathcal{L}_{\gamma}^{(4+n)} + \mathcal{L}_{f}^{(4+n)} \right) .
+\end{equation}
+
+A coefficient multiplying an operator of dimension $4+n$ carries mass dimension $-n$, whereas the dimension-$3$ axial fermion coupling $b_\mu^{(3)}$ carries mass dimension $+1$. Even-$n$ operators ($d = 4, 6$) are CPT-even ($k_F^{(4+n)}$ for photons, $c^{(4+n)}$ for fermions), while odd-$n$ operators ($d = 5$) are CPT-odd ($k_{AF}^{(5)}$ for photons, $a^{(5)}$ for fermions), alongside $b_\mu^{(3)}$. Keeping $D_\mu = \partial_\mu + iqA_\mu$ preserves interaction vertices for decay rates and cross sections; we set $D_\mu \to \partial_\mu$ only when extracting free-particle dispersion relations.
+
+Restricting to a single dominant order $n \in \{0, 1, 2\}$ ($d = 4, 5, 6$), imposing spatial isotropy in a preferred frame, and retaining only operators that yield independent leading-order dispersion shifts leaves:
+
+\begin{align}
+\mathcal{L}_{\gamma}^{(4+n)} &= -\frac{1}{4} \left(k_F^{(4+n)}\right)_{\kappa\lambda\mu\nu\alpha_1\dots\alpha_n} F^{\kappa\lambda} \partial^{\alpha_1}\dots\partial^{\alpha_n} F^{\mu\nu} , \qquad (n = 0, 2) \\
+\mathcal{L}_{\gamma}^{(5)} &= \frac{1}{2} \epsilon^{\kappa\lambda\mu\nu} A_\lambda \left(k_{AF}^{(5)}\right)_{\kappa\alpha\beta} \partial^\alpha \partial^\beta F_{\mu\nu} , \qquad (n = 1) \\
+\mathcal{L}_{f}^{(4+n)} &= \frac{1}{2} \left(k_f^{(4+n)}\right)_{\mu\nu_1\dots\nu_{n+1}} \bar{\psi}\gamma^\mu \left(i\overleftrightarrow{D}\right)^{\nu_1}\dots\left(i\overleftrightarrow{D}\right)^{\nu_{n+1}}\psi + \delta_{n,0}\, b_\mu^{(3)} \bar{\psi}\gamma_5\gamma^\mu\psi ,
+\end{align}
+
+where $k_f^{(4+n)} \equiv c^{(4+n)}$ for $n = 0, 2$ and $k_f^{(5)} \equiv a^{(5)}$ for $n = 1$, and the factors of $i\overleftrightarrow{D}$ ensure Hermiticity at every order.
+
+Projecting these isotropic tensors onto the Cosmic Microwave Background (CMB) rest frame $u^\mu = (1,0,0,0)$ reduces each sector to a single effective coupling per order: $\kappa_\gamma^{(n)}$ for photons and $\alpha_f^{(n)}$ for fermions (both of mass dimension $-n$), plus $b_f^{(3)} \equiv (b^{(3)})_0$. Applying the Bianchi identity, integration by parts, perturbative field redefinitions, and the lowest-order equations of motion ($\partial_0^2 \simeq \nabla^2$ inside first-order LIV terms at $E \gg m_e$) yields the CMB-frame effective photon Lagrangians:
+
+\begin{align}
+\mathcal{L}_{\mathrm{eff},\gamma}^{(0)} &= \frac{1}{2} \kappa_\gamma^{(0)} F_{0i} F^{0i} , \\
+\mathcal{L}_{\mathrm{eff},\gamma}^{(1)} &= -\frac{1}{2} \kappa_\gamma^{(1)} \epsilon_{ijk} A_i \partial_0^2 \partial_j A_k , \\
+\mathcal{L}_{\mathrm{eff},\gamma}^{(2)} &= \frac{1}{2} \kappa_\gamma^{(2)} F_{0i} \partial_0^2 F^{0i} ,
+\end{align}
+
+and the consolidated effective fermion Lagrangian:
+
+\begin{equation}
+\mathcal{L}_{\mathrm{eff},f}^{(n)} = \bar{\psi}\left[\alpha_f^{(n)}\gamma^0\left(i\partial_0\right)^{n+1} + \delta_{n,0}\, b_f^{(3)}\gamma_5\gamma^0\right]\psi .
+\end{equation}
+
+
+\section{Equations of Motion and Modified Dispersion Relations}
+
+Setting $D_\mu \to \partial_\mu$ in the free fermion sector, varying $\mathcal{L}_{\mathrm{QED}} + \mathcal{L}_{\mathrm{eff}}^{(n)}$ with respect to the fields, and transforming to momentum space ($\partial_0 \to -iE$, $\partial_i \to ip_i$, $|p| = \sqrt{p_i p_i}$) gives the linearized equations of motion.
+
+For transverse photons in Lorenz gauge ($\partial_\mu A^\mu = 0$), the momentum-space equations of motion are
+
+\begin{align}
+\left[E^2\left(1 - \kappa_\gamma^{(0)}\right) - |p|^2\right]A_i(p) &= 0 , & (n &= 0) \\
+\left[\left(E^2 - |p|^2\right)\delta_{ij} - i\kappa_\gamma^{(1)} E^2 |p| \epsilon_{ijk}\hat{p}_k\right]A_j(p) &= 0 , & (n &= 1) \\
+\left(E^2 - |p|^2 + \kappa_\gamma^{(2)} E^4\right)A_i(p) &= 0 , & (n &= 2)
+\end{align}
+
+where $\hat{p}_k = p_k/|p|$. Using circular polarization states satisfying $-i\epsilon_{ijk}\hat{p}_k\epsilon_j^{(\lambda_\alpha)} = \lambda_\alpha\epsilon_i^{(\lambda_\alpha)}$ ($\lambda_\alpha \in \{+1,-1\}$) and expanding to first order in $\kappa_\gamma^{(n)}$ (with $E^{2+n} \simeq |p|^{2+n}$ inside LIV corrections) yields the photon MDRs:
+
+\begin{align}
+E^2 &= |p|^2\left(1 + \kappa_\gamma^{(0)}\right) , & (n &= 0) \\
+E^2 &= |p|^2\left(1 - \lambda_\alpha \kappa_\gamma^{(1)} |p|\right) , & (n &= 1) \\
+E^2 &= |p|^2\left(1 - \kappa_\gamma^{(2)} |p|^2\right) . & (n &= 2)
+\end{align}
+
+For fermions, varying $\mathcal{L}_{\mathrm{QED},f} + \mathcal{L}_{\mathrm{eff},f}^{(n)}$ with respect to $\bar{\psi}$ yields the momentum-space Dirac equation:
+
+\begin{equation}
+\left[\gamma^0 E\left(1 + \alpha_f^{(n)} E^n\right) - \gamma^i p_i - m_e + \delta_{n,0}\, b_f^{(3)}\gamma_5\gamma^0\right]\psi(p) = 0 .
+\end{equation}
+
+Taking the determinant condition to first order in the LIV couplings (with helicity sign $\sigma_\alpha \in \{+1,-1\}$ at $n=0$ and $E^{2+n} \simeq |p|^{2+n}$ in the $n=1,2$ shifts) gives the fermion MDRs:
+
+\begin{align}
+E^2 &= |p|^2 + m_e^2 - 2\alpha_f^{(0)}\left(|p|^2 + m_e^2\right) - 2\sigma_\alpha b_f^{(3)}|p| , & (n &= 0) \\
+E^2 &= |p|^2 + m_e^2 - 2\alpha_f^{(1)}|p|^3 , & (n &= 1) \\
+E^2 &= |p|^2 + m_e^2 - 2\alpha_f^{(2)}|p|^4 . & (n &= 2)
+\end{align}
+
+Finally, introducing the phenomenological MDR sign factor $s_\alpha^{(n)} \in \{+1,-1\}$, the dimensionless $n=0$ parameter $\delta_\alpha^{(0)} \ge 0$, and the suppression scale $\Lambda_\alpha^{(n)} > 0$ ($n \ge 1$), the high-energy ($E \gg m_e$) MDRs map onto the SME coefficients as:
+
+\begin{table}[h]
+\centering
+\begin{tabular}{ccc}
+\hline
+Order $n$ & Photon ($\gamma$) & Fermion ($e$) \\
+\hline
+$n = 0$ & $s_{\gamma,\alpha}^{(0)}\delta_{\gamma,\alpha}^{(0)} \equiv \kappa_\gamma^{(0)}$ & $s_{e,\alpha}^{(0)}\delta_{e,\alpha}^{(0)} \equiv -2\alpha_f^{(0)}$ \\
+$n = 1$ & $s_{\gamma,\alpha}^{(1)} / \Lambda_{\gamma,\alpha}^{(1)} \equiv -\lambda_\alpha \kappa_\gamma^{(1)}$ & $s_{e,\alpha}^{(1)} / \Lambda_{e,\alpha}^{(1)} \equiv -2\alpha_f^{(1)}$ \\
+$n = 2$ & $s_{\gamma,\alpha}^{(2)} / \left(\Lambda_{\gamma,\alpha}^{(2)}\right)^2 \equiv -\kappa_\gamma^{(2)}$ & $s_{e,\alpha}^{(2)} / \left(\Lambda_{e,\alpha}^{(2)}\right)^2 \equiv -2\alpha_f^{(2)}$ \\
+\hline
+\end{tabular}
+
+\end{table}
