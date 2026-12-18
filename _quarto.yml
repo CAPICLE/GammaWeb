@@ -10,6 +10,10 @@ website:
     #  light: img/logo/logo_white.png
     #  dark: img/logo/logo_white.png
     left:
+      - text: "Model"
+        href: doc/model.qmd
+      - text: "Effects"
+        href: doc/effects.qmd
       - text: "Bounds"
         href: doc/bounds.qmd
     right:
